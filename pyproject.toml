@@ -1,0 +1,20 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="site-crawl-auditor"
+version="0.1.0"
+description="Polite sitemap crawler, link checker, SEO/meta and performance auditor for sites you own"
+readme="README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+authors=[{name="Akewushola Abdulbakri Temitope"}]
+keywords=["security","web","testing","cli"]
+classifiers=["License :: OSI Approved :: MIT License","Programming Language :: Python :: 3"]
+
+[project.scripts]
+site-crawl-auditor="crawl_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
